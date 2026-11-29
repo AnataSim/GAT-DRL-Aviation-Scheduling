@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-11-29 13:11:19",
+  "original_total_delay_min": 941.0,
+  "results": [
+    {
+      "method": "Unoptimized",
+      "total_delay": 893.0,
+      "clash_rate": 0.0,
+      "constraint_satisfaction": 100.0,
+      "reward": -0.5945802337938363,
+      "inference_ms": 24.783899993053637,
+      "violations": 0,
+      "delay_reduction_rate": 5.100956429330499,
+      "constraint_details": {
+        "dual_assign": 0,
+        "turnaround": 0,
+        "gate_cap": 0,
+        "curfew": 0
+      }
+    },
+    {
+      "method": "Genetic Algorithm",
+      "total_delay": 807.0,
+      "clash_rate": 0.0,
+      "constraint_satisfaction": 100.0,
+      "reward": 3.6358767268862913,
+      "inference_ms": 12534.411800006637,
+      "violations": 0,
+      "delay_reduction_rate": 14.240170031880977,
+      "constraint_details": {
+        "dual_assign": 0,
+        "turnaround": 0,
+        "gate_cap": 0,
+        "curfew": 0
+      }
+    },
+    {
+      "method": "GAT-PPO (Proposed)",
+      "total_delay": 830.0,
+      "clash_rate": 0.0,
+      "constraint_satisfaction": 100.0,
+      "reward": 3.3992348565356005,
+      "inference_ms": 2742.3044000024674,
+      "violations": 0,
+      "delay_reduction_rate": 11.79596174282678,
+      "constraint_details": {
+        "dual_assign": 0,
+        "turnaround": 0,
+        "gate_cap": 0,
+        "curfew": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "fleet": [
+    "PK-AA0",
+    "PK-AA1",
+    "PK-AA2",
+    "PK-AB0",
+    "PK-AB1",
+    "PK-AB2",
+    "PK-AC0",
+    "PK-AC1",
+    "PK-AC2",
+    "PK-AD0",
+    "PK-AD1",
+    "PK-AD2",
+    "PK-AE0",
+    "PK-AE1",
+    "PK-AE2"
+  ],
+  "capacity": {
+    "PK-AA0": 180,
+    "PK-AA1": 150,
+    "PK-AA2": 215,
+    "PK-AB0": 150,
+    "PK-AB1": 150,
+    "PK-AB2": 189,
+    "PK-AC0": 215,
+    "PK-AC1": 189,
+    "PK-AC2": 215,
+    "PK-AD0": 150,
+    "PK-AD1": 215,
+    "PK-AD2": 180,
+    "PK-AE0": 189,
+    "PK-AE1": 230,
+    "PK-AE2": 189
+  }
+}

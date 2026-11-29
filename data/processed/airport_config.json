@@ -1,0 +1,74 @@
+{
+  "CGK": {
+    "name": "Soekarno-Hatta",
+    "lat": -6.125,
+    "lon": 106.655,
+    "gates": 42,
+    "runway_slots_per_hour": 36,
+    "curfew_start": 23,
+    "curfew_end": 5
+  },
+  "SUB": {
+    "name": "Juanda",
+    "lat": -7.38,
+    "lon": 112.787,
+    "gates": 18,
+    "runway_slots_per_hour": 24,
+    "curfew_start": 23,
+    "curfew_end": 5
+  },
+  "DPS": {
+    "name": "Ngurah Rai",
+    "lat": -8.748,
+    "lon": 115.167,
+    "gates": 20,
+    "runway_slots_per_hour": 20,
+    "curfew_start": 0,
+    "curfew_end": 4
+  },
+  "UPG": {
+    "name": "Sultan Hasanuddin",
+    "lat": -5.061,
+    "lon": 119.554,
+    "gates": 12,
+    "runway_slots_per_hour": 16,
+    "curfew_start": 23,
+    "curfew_end": 5
+  },
+  "JOG": {
+    "name": "Yogyakarta",
+    "lat": -7.788,
+    "lon": 110.432,
+    "gates": 10,
+    "runway_slots_per_hour": 14,
+    "curfew_start": 22,
+    "curfew_end": 6
+  },
+  "BPN": {
+    "name": "Sepinggan",
+    "lat": -1.268,
+    "lon": 116.894,
+    "gates": 10,
+    "runway_slots_per_hour": 14,
+    "curfew_start": 23,
+    "curfew_end": 5
+  },
+  "PLM": {
+    "name": "Sultan M. Badaruddin II",
+    "lat": -2.898,
+    "lon": 104.7,
+    "gates": 8,
+    "runway_slots_per_hour": 12,
+    "curfew_start": 22,
+    "curfew_end": 6
+  },
+  "KNO": {
+    "name": "Kualanamu",
+    "lat": 3.642,
+    "lon": 98.885,
+    "gates": 14,
+    "runway_slots_per_hour": 18,
+    "curfew_start": 23,
+    "curfew_end": 5
+  }
+}

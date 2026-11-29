@@ -1,0 +1,1052 @@
+[
+  {
+    "episode": 0,
+    "reward": -10.002528735632183,
+    "loss": 25.137751658757526,
+    "violations": 0,
+    "total_delay": 2306.0
+  },
+  {
+    "episode": 1,
+    "reward": -8.37476569407604,
+    "loss": 9.276125808556875,
+    "violations": 0,
+    "total_delay": 2166.0
+  },
+  {
+    "episode": 2,
+    "reward": -9.757595048629533,
+    "loss": 8.9713927321136,
+    "violations": 0,
+    "total_delay": 2248.0
+  },
+  {
+    "episode": 3,
+    "reward": -11.298479221927497,
+    "loss": 10.9408830323567,
+    "violations": 0,
+    "total_delay": 2263.0
+  },
+  {
+    "episode": 4,
+    "reward": -5.323023872679045,
+    "loss": 0.40777544180552167,
+    "violations": 0,
+    "total_delay": 1605.0
+  },
+  {
+    "episode": 5,
+    "reward": -5.905782493368701,
+    "loss": 0.030359307924906414,
+    "violations": 0,
+    "total_delay": 1797.0
+  },
+  {
+    "episode": 6,
+    "reward": -7.294058355437666,
+    "loss": 2.005057589461406,
+    "violations": 0,
+    "total_delay": 1889.0
+  },
+  {
+    "episode": 7,
+    "reward": -11.76765694076039,
+    "loss": 12.61371730764707,
+    "violations": 0,
+    "total_delay": 2481.0
+  },
+  {
+    "episode": 8,
+    "reward": -8.80399646330681,
+    "loss": 3.3938735524813333,
+    "violations": 0,
+    "total_delay": 1907.0
+  },
+  {
+    "episode": 9,
+    "reward": -5.194022988505747,
+    "loss": 1.1475396482273936,
+    "violations": 0,
+    "total_delay": 1420.0
+  },
+  {
+    "episode": 10,
+    "reward": -9.03918656056587,
+    "loss": 4.746967847148578,
+    "violations": 0,
+    "total_delay": 2312.0
+  },
+  {
+    "episode": 11,
+    "reward": -6.235243147656941,
+    "loss": 0.6578857700030009,
+    "violations": 0,
+    "total_delay": 1636.0
+  },
+  {
+    "episode": 12,
+    "reward": -6.794164456233421,
+    "loss": 1.181141131867965,
+    "violations": 0,
+    "total_delay": 1840.0
+  },
+  {
+    "episode": 13,
+    "reward": -8.530468611847922,
+    "loss": 3.2723233935733638,
+    "violations": 0,
+    "total_delay": 2069.0
+  },
+  {
+    "episode": 14,
+    "reward": -5.473969938107869,
+    "loss": 0.542928627692163,
+    "violations": 0,
+    "total_delay": 1576.0
+  },
+  {
+    "episode": 15,
+    "reward": -7.135030946065429,
+    "loss": 0.9806297620137533,
+    "violations": 0,
+    "total_delay": 1910.0
+  },
+  {
+    "episode": 16,
+    "reward": -7.8420335985853225,
+    "loss": 2.0318991440969207,
+    "violations": 0,
+    "total_delay": 1975.0
+  },
+  {
+    "episode": 17,
+    "reward": -8.378603006189213,
+    "loss": 2.378483656172951,
+    "violations": 0,
+    "total_delay": 1898.0
+  },
+  {
+    "episode": 18,
+    "reward": -4.606277630415562,
+    "loss": 0.5954546518623829,
+    "violations": 0,
+    "total_delay": 1458.0
+  },
+  {
+    "episode": 19,
+    "reward": -11.105181255526084,
+    "loss": 10.597551902135214,
+    "violations": 0,
+    "total_delay": 2357.0
+  },
+  {
+    "episode": 20,
+    "reward": -6.3718656056587095,
+    "loss": 1.1044630880157154,
+    "violations": 0,
+    "total_delay": 1538.0
+  },
+  {
+    "episode": 21,
+    "reward": -9.719027409372234,
+    "loss": 8.328014865517616,
+    "violations": 0,
+    "total_delay": 2240.0
+  },
+  {
+    "episode": 22,
+    "reward": -6.337824933687003,
+    "loss": 0.9641940034925938,
+    "violations": 0,
+    "total_delay": 2004.0
+  },
+  {
+    "episode": 23,
+    "reward": -7.975331564986737,
+    "loss": 2.788763793806235,
+    "violations": 0,
+    "total_delay": 1780.0
+  },
+  {
+    "episode": 24,
+    "reward": -10.995897435897435,
+    "loss": 8.13042432318131,
+    "violations": 0,
+    "total_delay": 2192.0
+  },
+  {
+    "episode": 25,
+    "reward": -5.446808134394342,
+    "loss": 0.22953452169895172,
+    "violations": 0,
+    "total_delay": 1688.0
+  },
+  {
+    "episode": 26,
+    "reward": -7.498532272325376,
+    "loss": 1.4361865321795146,
+    "violations": 0,
+    "total_delay": 2222.0
+  },
+  {
+    "episode": 27,
+    "reward": -7.3345181255526075,
+    "loss": 1.3879246978710096,
+    "violations": 0,
+    "total_delay": 2030.0
+  },
+  {
+    "episode": 28,
+    "reward": -3.496976127320955,
+    "loss": 1.3236480355262756,
+    "violations": 0,
+    "total_delay": 1320.0
+  },
+  {
+    "episode": 29,
+    "reward": -9.066295313881522,
+    "loss": 5.137149492899577,
+    "violations": 0,
+    "total_delay": 2166.0
+  },
+  {
+    "episode": 30,
+    "reward": -8.884686118479221,
+    "loss": 4.303491182625294,
+    "violations": 0,
+    "total_delay": 1883.0
+  },
+  {
+    "episode": 31,
+    "reward": -6.073580901856763,
+    "loss": 0.44884732738137245,
+    "violations": 0,
+    "total_delay": 1782.0
+  },
+  {
+    "episode": 32,
+    "reward": -10.16442086648983,
+    "loss": 7.7323906769355135,
+    "violations": 0,
+    "total_delay": 2148.0
+  },
+  {
+    "episode": 33,
+    "reward": -5.746984969053935,
+    "loss": 0.3804520865281423,
+    "violations": 0,
+    "total_delay": 1680.0
+  },
+  {
+    "episode": 34,
+    "reward": -1.248364279398762,
+    "loss": 1.4581137572725613,
+    "violations": 0,
+    "total_delay": 1217.0
+  },
+  {
+    "episode": 35,
+    "reward": -3.2220689655172414,
+    "loss": -1.0753009517987568,
+    "violations": 0,
+    "total_delay": 1247.0
+  },
+  {
+    "episode": 36,
+    "reward": -8.749266136162689,
+    "loss": 11.229237504303455,
+    "violations": 0,
+    "total_delay": 1644.0
+  },
+  {
+    "episode": 37,
+    "reward": -8.9389566755084,
+    "loss": 8.314282022416592,
+    "violations": 0,
+    "total_delay": 2047.0
+  },
+  {
+    "episode": 38,
+    "reward": 2.9021396993810784,
+    "loss": 10.64792307217916,
+    "violations": 0,
+    "total_delay": 1077.0
+  },
+  {
+    "episode": 39,
+    "reward": -5.973916887709992,
+    "loss": 1.461112974366794,
+    "violations": 0,
+    "total_delay": 1522.0
+  },
+  {
+    "episode": 40,
+    "reward": -6.056958443854995,
+    "loss": 2.336889337748289,
+    "violations": 0,
+    "total_delay": 1635.0
+  },
+  {
+    "episode": 41,
+    "reward": -4.871954022988506,
+    "loss": 0.5509456483026346,
+    "violations": 0,
+    "total_delay": 1548.0
+  },
+  {
+    "episode": 42,
+    "reward": -6.41237842617153,
+    "loss": 1.8665319525947173,
+    "violations": 0,
+    "total_delay": 1633.0
+  },
+  {
+    "episode": 43,
+    "reward": -5.5658885941644565,
+    "loss": 0.6930575296282768,
+    "violations": 0,
+    "total_delay": 1465.0
+  },
+  {
+    "episode": 44,
+    "reward": -7.449531388152078,
+    "loss": 2.3547071342666945,
+    "violations": 0,
+    "total_delay": 1778.0
+  },
+  {
+    "episode": 45,
+    "reward": -4.7569938107869145,
+    "loss": 0.36484239374597865,
+    "violations": 0,
+    "total_delay": 1377.0
+  },
+  {
+    "episode": 46,
+    "reward": -7.71183023872679,
+    "loss": 3.129890157530705,
+    "violations": 0,
+    "total_delay": 1778.0
+  },
+  {
+    "episode": 47,
+    "reward": -9.486702033598585,
+    "loss": 5.945055648684502,
+    "violations": 0,
+    "total_delay": 1911.0
+  },
+  {
+    "episode": 48,
+    "reward": -7.689018567639257,
+    "loss": 2.4002635253127664,
+    "violations": 0,
+    "total_delay": 1806.0
+  },
+  {
+    "episode": 49,
+    "reward": -5.38210433244916,
+    "loss": 0.40494175131122273,
+    "violations": 0,
+    "total_delay": 1617.0
+  },
+  {
+    "episode": 50,
+    "reward": -6.8922723253757745,
+    "loss": 0.7953381853488585,
+    "violations": 0,
+    "total_delay": 2047.0
+  },
+  {
+    "episode": 51,
+    "reward": -8.984686118479223,
+    "loss": 3.7128963197271028,
+    "violations": 0,
+    "total_delay": 2144.0
+  },
+  {
+    "episode": 52,
+    "reward": -7.177435897435897,
+    "loss": 1.3563041736682255,
+    "violations": 0,
+    "total_delay": 1692.0
+  },
+  {
+    "episode": 53,
+    "reward": -5.073103448275862,
+    "loss": 0.30853667358557385,
+    "violations": 0,
+    "total_delay": 1470.0
+  },
+  {
+    "episode": 54,
+    "reward": -4.838885941644563,
+    "loss": -0.1460391979975005,
+    "violations": 0,
+    "total_delay": 1497.0
+  },
+  {
+    "episode": 55,
+    "reward": -6.1364456233421745,
+    "loss": 1.2217766538572807,
+    "violations": 0,
+    "total_delay": 1534.0
+  },
+  {
+    "episode": 56,
+    "reward": -4.309195402298851,
+    "loss": -0.03964671492576599,
+    "violations": 0,
+    "total_delay": 1485.0
+  },
+  {
+    "episode": 57,
+    "reward": -6.105039787798408,
+    "loss": 1.4813180789351463,
+    "violations": 0,
+    "total_delay": 1741.0
+  },
+  {
+    "episode": 58,
+    "reward": -7.096746242263484,
+    "loss": 2.5099005551698306,
+    "violations": 0,
+    "total_delay": 1625.0
+  },
+  {
+    "episode": 59,
+    "reward": -4.465358090185677,
+    "loss": 0.24060313714047274,
+    "violations": 0,
+    "total_delay": 1422.0
+  },
+  {
+    "episode": 60,
+    "reward": -12.831193633952253,
+    "loss": 22.074717164039612,
+    "violations": 1,
+    "total_delay": 2664.0
+  },
+  {
+    "episode": 61,
+    "reward": -8.813510167992927,
+    "loss": 4.395913812331855,
+    "violations": 0,
+    "total_delay": 1967.0
+  },
+  {
+    "episode": 62,
+    "reward": -4.3461007957559685,
+    "loss": 0.9524055334428946,
+    "violations": 0,
+    "total_delay": 1379.0
+  },
+  {
+    "episode": 63,
+    "reward": -6.451635720601237,
+    "loss": 0.6995533459509412,
+    "violations": 0,
+    "total_delay": 1674.0
+  },
+  {
+    "episode": 64,
+    "reward": -5.782917771883289,
+    "loss": 0.45636757959922153,
+    "violations": 0,
+    "total_delay": 1757.0
+  },
+  {
+    "episode": 65,
+    "reward": -7.1383554376657825,
+    "loss": 2.3995668018857637,
+    "violations": 0,
+    "total_delay": 1912.0
+  },
+  {
+    "episode": 66,
+    "reward": -4.963819628647215,
+    "loss": 0.173098623752594,
+    "violations": 0,
+    "total_delay": 1593.0
+  },
+  {
+    "episode": 67,
+    "reward": -6.221432360742705,
+    "loss": 0.8818650959680477,
+    "violations": 0,
+    "total_delay": 1632.0
+  },
+  {
+    "episode": 68,
+    "reward": -7.13027409372237,
+    "loss": 2.1567694464077554,
+    "violations": 0,
+    "total_delay": 1785.0
+  },
+  {
+    "episode": 69,
+    "reward": -8.206967285587975,
+    "loss": 4.339531001945336,
+    "violations": 0,
+    "total_delay": 2029.0
+  },
+  {
+    "episode": 70,
+    "reward": -7.055773651635721,
+    "loss": 1.5521837151609361,
+    "violations": 0,
+    "total_delay": 1965.0
+  },
+  {
+    "episode": 71,
+    "reward": -7.659911582670203,
+    "loss": 1.9566242781778176,
+    "violations": 0,
+    "total_delay": 1995.0
+  },
+  {
+    "episode": 72,
+    "reward": -7.57160035366932,
+    "loss": 1.3346278791626294,
+    "violations": 0,
+    "total_delay": 2008.0
+  },
+  {
+    "episode": 73,
+    "reward": -7.0731388152077805,
+    "loss": 0.7705859442551931,
+    "violations": 0,
+    "total_delay": 1880.0
+  },
+  {
+    "episode": 74,
+    "reward": -8.847780725022105,
+    "loss": 2.8714497089385986,
+    "violations": 0,
+    "total_delay": 1911.0
+  },
+  {
+    "episode": 75,
+    "reward": -5.0704686118479225,
+    "loss": 0.37328674147526425,
+    "violations": 0,
+    "total_delay": 1590.0
+  },
+  {
+    "episode": 76,
+    "reward": -6.139770114942529,
+    "loss": 0.23459837585687637,
+    "violations": 0,
+    "total_delay": 1734.0
+  },
+  {
+    "episode": 77,
+    "reward": -4.296816976127321,
+    "loss": -0.3713002310444911,
+    "violations": 0,
+    "total_delay": 1391.0
+  },
+  {
+    "episode": 78,
+    "reward": -8.066277630415561,
+    "loss": 6.023687606056531,
+    "violations": 0,
+    "total_delay": 1916.0
+  },
+  {
+    "episode": 79,
+    "reward": -9.486242263483643,
+    "loss": 9.045970844725767,
+    "violations": 0,
+    "total_delay": 2117.0
+  },
+  {
+    "episode": 80,
+    "reward": -5.466808134394341,
+    "loss": 0.5859360682467619,
+    "violations": 0,
+    "total_delay": 1596.0
+  },
+  {
+    "episode": 81,
+    "reward": -9.192714412024756,
+    "loss": 5.877199828624725,
+    "violations": 0,
+    "total_delay": 1763.0
+  },
+  {
+    "episode": 82,
+    "reward": -10.044933687002652,
+    "loss": 7.737659218410651,
+    "violations": 0,
+    "total_delay": 2106.0
+  },
+  {
+    "episode": 83,
+    "reward": -9.133916887709992,
+    "loss": 4.901207861800988,
+    "violations": 0,
+    "total_delay": 2059.0
+  },
+  {
+    "episode": 84,
+    "reward": -7.44976127320955,
+    "loss": 1.768875278532505,
+    "violations": 0,
+    "total_delay": 1818.0
+  },
+  {
+    "episode": 85,
+    "reward": -4.692926613616269,
+    "loss": 0.763686016201973,
+    "violations": 0,
+    "total_delay": 1474.0
+  },
+  {
+    "episode": 86,
+    "reward": -4.868859416445623,
+    "loss": 0.02345465620358785,
+    "violations": 0,
+    "total_delay": 1448.0
+  },
+  {
+    "episode": 87,
+    "reward": -5.610592396109637,
+    "loss": 0.39407390790681046,
+    "violations": 0,
+    "total_delay": 1845.0
+  },
+  {
+    "episode": 88,
+    "reward": -8.239345711759505,
+    "loss": 4.134879646201928,
+    "violations": 0,
+    "total_delay": 1847.0
+  },
+  {
+    "episode": 89,
+    "reward": -5.938620689655172,
+    "loss": 0.7849926863176128,
+    "violations": 0,
+    "total_delay": 1804.0
+  },
+  {
+    "episode": 90,
+    "reward": -8.374305923961096,
+    "loss": 3.5255722055832543,
+    "violations": 0,
+    "total_delay": 1655.0
+  },
+  {
+    "episode": 91,
+    "reward": -6.707745358090186,
+    "loss": 1.4443283726771672,
+    "violations": 0,
+    "total_delay": 1549.0
+  },
+  {
+    "episode": 92,
+    "reward": -7.771087533156498,
+    "loss": 1.9466068525798619,
+    "violations": 0,
+    "total_delay": 1944.0
+  },
+  {
+    "episode": 93,
+    "reward": -9.287444739168876,
+    "loss": 4.601785043875377,
+    "violations": 0,
+    "total_delay": 2356.0
+  },
+  {
+    "episode": 94,
+    "reward": -5.1821043324491605,
+    "loss": 0.8878238263229529,
+    "violations": 0,
+    "total_delay": 1416.0
+  },
+  {
+    "episode": 95,
+    "reward": -9.33340406719717,
+    "loss": 5.1553896715243654,
+    "violations": 0,
+    "total_delay": 2258.0
+  },
+  {
+    "episode": 96,
+    "reward": -7.471653404067197,
+    "loss": 2.14896804963549,
+    "violations": 0,
+    "total_delay": 1553.0
+  },
+  {
+    "episode": 97,
+    "reward": -10.337718832891246,
+    "loss": 8.345841817557812,
+    "violations": 0,
+    "total_delay": 2360.0
+  },
+  {
+    "episode": 98,
+    "reward": -8.624509283819629,
+    "loss": 3.778230602542559,
+    "violations": 0,
+    "total_delay": 1854.0
+  },
+  {
+    "episode": 99,
+    "reward": -9.0189566755084,
+    "loss": 3.569223979332795,
+    "violations": 0,
+    "total_delay": 2036.0
+  },
+  {
+    "episode": 100,
+    "reward": -7.5620866489832,
+    "loss": 1.3748145569115877,
+    "violations": 0,
+    "total_delay": 1908.0
+  },
+  {
+    "episode": 101,
+    "reward": -6.359717064544651,
+    "loss": 0.6281238943338394,
+    "violations": 0,
+    "total_delay": 1718.0
+  },
+  {
+    "episode": 102,
+    "reward": -9.336958443854995,
+    "loss": 3.635216192652782,
+    "violations": 0,
+    "total_delay": 2173.0
+  },
+  {
+    "episode": 103,
+    "reward": -6.672042440318304,
+    "loss": 0.9947189365824064,
+    "violations": 0,
+    "total_delay": 1660.0
+  },
+  {
+    "episode": 104,
+    "reward": -3.747179487179487,
+    "loss": 0.8640379558006922,
+    "violations": 0,
+    "total_delay": 1341.0
+  },
+  {
+    "episode": 105,
+    "reward": -8.776145004420867,
+    "loss": 5.319806884353359,
+    "violations": 0,
+    "total_delay": 2461.0
+  },
+  {
+    "episode": 106,
+    "reward": -4.685305039787798,
+    "loss": -0.1316999333600203,
+    "violations": 0,
+    "total_delay": 1645.0
+  },
+  {
+    "episode": 107,
+    "reward": -6.598001768346595,
+    "loss": 1.311043957869212,
+    "violations": 0,
+    "total_delay": 1755.0
+  },
+  {
+    "episode": 108,
+    "reward": -10.663112290008842,
+    "loss": 11.265889450907707,
+    "violations": 0,
+    "total_delay": 2582.0
+  },
+  {
+    "episode": 109,
+    "reward": -6.862245800176835,
+    "loss": 1.2053283403317134,
+    "violations": 0,
+    "total_delay": 1983.0
+  },
+  {
+    "episode": 110,
+    "reward": -7.582599469496021,
+    "loss": 1.7570827640593052,
+    "violations": 0,
+    "total_delay": 1734.0
+  },
+  {
+    "episode": 111,
+    "reward": -4.520831122900088,
+    "loss": 0.2406854952375094,
+    "violations": 0,
+    "total_delay": 1523.0
+  },
+  {
+    "episode": 112,
+    "reward": -4.855508399646331,
+    "loss": -0.47298310448726016,
+    "violations": 0,
+    "total_delay": 1676.0
+  },
+  {
+    "episode": 113,
+    "reward": -6.029796640141468,
+    "loss": 1.2011521682143211,
+    "violations": 0,
+    "total_delay": 1775.0
+  },
+  {
+    "episode": 114,
+    "reward": -7.545694076038904,
+    "loss": 3.645941590269407,
+    "violations": 0,
+    "total_delay": 1929.0
+  },
+  {
+    "episode": 115,
+    "reward": -6.130486295313881,
+    "loss": 1.2300462126731873,
+    "violations": 0,
+    "total_delay": 1477.0
+  },
+  {
+    "episode": 116,
+    "reward": -6.491352785145889,
+    "loss": 1.4868566691875458,
+    "violations": 0,
+    "total_delay": 1841.0
+  },
+  {
+    "episode": 117,
+    "reward": -4.417276746242264,
+    "loss": 0.003286003756026427,
+    "violations": 0,
+    "total_delay": 1497.0
+  },
+  {
+    "episode": 118,
+    "reward": -6.5135278514588855,
+    "loss": 1.7363194848100345,
+    "violations": 0,
+    "total_delay": 1741.0
+  },
+  {
+    "episode": 119,
+    "reward": -10.69050397877984,
+    "loss": 11.668771187464396,
+    "violations": 0,
+    "total_delay": 2468.0
+  },
+  {
+    "episode": 120,
+    "reward": -7.847533156498674,
+    "loss": 2.4678774305308857,
+    "violations": 0,
+    "total_delay": 2009.0
+  },
+  {
+    "episode": 121,
+    "reward": -6.103607427055703,
+    "loss": 0.7129181896646818,
+    "violations": 0,
+    "total_delay": 1697.0
+  },
+  {
+    "episode": 122,
+    "reward": -4.6662776304155615,
+    "loss": 0.8909521034608284,
+    "violations": 0,
+    "total_delay": 1305.0
+  },
+  {
+    "episode": 123,
+    "reward": -5.252820512820513,
+    "loss": 0.133663951108853,
+    "violations": 0,
+    "total_delay": 1435.0
+  },
+  {
+    "episode": 124,
+    "reward": -6.269513704686118,
+    "loss": 1.434623007973035,
+    "violations": 0,
+    "total_delay": 1894.0
+  },
+  {
+    "episode": 125,
+    "reward": -6.905110521662246,
+    "loss": 2.5877149682492018,
+    "violations": 0,
+    "total_delay": 1671.0
+  },
+  {
+    "episode": 126,
+    "reward": -9.212254641909814,
+    "loss": 5.813032561292251,
+    "violations": 0,
+    "total_delay": 1851.0
+  },
+  {
+    "episode": 127,
+    "reward": -9.147267904509285,
+    "loss": 4.886718566219012,
+    "violations": 0,
+    "total_delay": 1990.0
+  },
+  {
+    "episode": 128,
+    "reward": -5.4161450044208665,
+    "loss": 1.1841496576865513,
+    "violations": 0,
+    "total_delay": 1364.0
+  },
+  {
+    "episode": 129,
+    "reward": -7.714694960212202,
+    "loss": 1.8259621211327612,
+    "violations": 0,
+    "total_delay": 1816.0
+  },
+  {
+    "episode": 130,
+    "reward": -9.107267904509284,
+    "loss": 3.932362593089541,
+    "violations": 0,
+    "total_delay": 1928.0
+  },
+  {
+    "episode": 131,
+    "reward": -2.730026525198939,
+    "loss": 2.494942241658767,
+    "violations": 0,
+    "total_delay": 1224.0
+  },
+  {
+    "episode": 132,
+    "reward": -7.3366931918656055,
+    "loss": 1.4480883317689102,
+    "violations": 0,
+    "total_delay": 1935.0
+  },
+  {
+    "episode": 133,
+    "reward": -5.961255526083113,
+    "loss": 0.4733739069197327,
+    "violations": 0,
+    "total_delay": 1779.0
+  },
+  {
+    "episode": 134,
+    "reward": -7.523801945181257,
+    "loss": 2.1468959217891097,
+    "violations": 0,
+    "total_delay": 1827.0
+  },
+  {
+    "episode": 135,
+    "reward": -7.860141467727675,
+    "loss": 2.5570624272028604,
+    "violations": 0,
+    "total_delay": 1828.0
+  },
+  {
+    "episode": 136,
+    "reward": -5.499416445623343,
+    "loss": 0.48759106422464055,
+    "violations": 0,
+    "total_delay": 1624.0
+  },
+  {
+    "episode": 137,
+    "reward": -10.841450044208665,
+    "loss": 7.472557082772255,
+    "violations": 0,
+    "total_delay": 2132.0
+  },
+  {
+    "episode": 138,
+    "reward": -12.951229000884172,
+    "loss": 15.265160496036211,
+    "violations": 0,
+    "total_delay": 2720.0
+  },
+  {
+    "episode": 139,
+    "reward": -10.227745358090186,
+    "loss": 4.617033519471685,
+    "violations": 0,
+    "total_delay": 2232.0
+  },
+  {
+    "episode": 140,
+    "reward": -2.5735455349248455,
+    "loss": 3.27866738041242,
+    "violations": 0,
+    "total_delay": 1446.0
+  },
+  {
+    "episode": 141,
+    "reward": -4.382033598585323,
+    "loss": 0.4298781218628089,
+    "violations": 0,
+    "total_delay": 1538.0
+  },
+  {
+    "episode": 142,
+    "reward": -8.218885941644562,
+    "loss": 2.806208776930968,
+    "violations": 0,
+    "total_delay": 1866.0
+  },
+  {
+    "episode": 143,
+    "reward": -9.531229000884174,
+    "loss": 5.782854580630858,
+    "violations": 0,
+    "total_delay": 1848.0
+  },
+  {
+    "episode": 144,
+    "reward": -7.00316534040672,
+    "loss": 1.3040011410290997,
+    "violations": 0,
+    "total_delay": 1822.0
+  },
+  {
+    "episode": 145,
+    "reward": -7.977736516357206,
+    "loss": 2.563637817899386,
+    "violations": 0,
+    "total_delay": 1763.0
+  },
+  {
+    "episode": 146,
+    "reward": -6.453757736516358,
+    "loss": 0.6731890315810839,
+    "violations": 0,
+    "total_delay": 1825.0
+  },
+  {
+    "episode": 147,
+    "reward": -5.257347480106102,
+    "loss": -0.10722429965001841,
+    "violations": 0,
+    "total_delay": 1758.0
+  },
+  {
+    "episode": 148,
+    "reward": -8.688293545534925,
+    "loss": 3.7679465437928834,
+    "violations": 0,
+    "total_delay": 2041.0
+  },
+  {
+    "episode": 149,
+    "reward": -10.956640141467727,
+    "loss": 9.264406852424145,
+    "violations": 0,
+    "total_delay": 2320.0
+  }
+]
