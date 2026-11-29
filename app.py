@@ -68,6 +68,42 @@ html, body, [data-testid="stAppViewContainer"] {
     max-width: 100vw !important;
 }
 
+/* Eliminate giant empty gap above dashboard title on Desktop & Mobile */
+header[data-testid="stHeader"] {
+    height: 2.2rem !important;
+    background: transparent !important;
+}
+.block-container {
+    padding-top: 1.25rem !important;
+    padding-bottom: 2rem !important;
+}
+h1, [data-testid="stTitle"] {
+    margin-top: -0.6rem !important;
+    padding-top: 0 !important;
+}
+
+/* TOP LOADING HORIZONTAL PROGRESS BAR (Left-to-Right Initial Progress) */
+#top-progress-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 3.5px;
+    width: 0%;
+    background: linear-gradient(90deg, #38bdf8, #2563eb, #6366f1);
+    box-shadow: 0 0 12px rgba(56, 189, 248, 0.9), 0 0 4px #38bdf8;
+    z-index: 99999999;
+    pointer-events: none;
+    border-radius: 0 2px 2px 0;
+    animation: topProgressAnim 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+@keyframes topProgressAnim {
+    0% { width: 0%; opacity: 1; }
+    35% { width: 55%; opacity: 1; }
+    70% { width: 88%; opacity: 1; }
+    92% { width: 100%; opacity: 1; }
+    100% { width: 100%; opacity: 0; }
+}
+
 /* Floating / Top-Right GitHub Quick Access Button */
 .github-corner-btn {
     position: fixed;
@@ -221,6 +257,9 @@ html, body, [data-testid="stAppViewContainer"] {
 }
 </style>
 
+<!-- Top Horizontal Loading Progress Bar -->
+<div id="top-progress-bar"></div>
+
 <!-- Top Right GitHub Access Link -->
 <a href="https://github.com/AnataSim/GAT-DRL-Aviation-Scheduling" target="_blank" rel="noopener noreferrer" class="github-corner-btn" title="View Source on GitHub">
     <svg height="16" width="16" viewBox="0 0 16 16">
@@ -277,9 +316,19 @@ with st.sidebar.expander("⚙️ Pengaturan Evaluasi Real-Time", expanded=False)
     </div>
     """, unsafe_allow_html=True)
 
-# 2. Mode Input Data (Tabs)
+# 2. Mode Input Data (Tabs) - Default: 📡 Live OpenSky
 st.sidebar.markdown("<p style='font-size:0.82rem; font-weight:600; color:#cbd5e1; margin-bottom:4px; text-transform:uppercase; letter-spacing:0.5px;'>Pilih Sumber Data & Skenario:</p>", unsafe_allow_html=True)
-tab_sim, tab_live = st.sidebar.tabs(["🌪️ Simulasi Disrupsi", "📡 Live OpenSky"])
+tab_live, tab_sim = st.sidebar.tabs(["📡 Live OpenSky", "🌪️ Simulasi Disrupsi"])
+
+with tab_live:
+    # Fitur: Tombol Ambil Data Live OpenSky
+    # Deskripsi: Mengambil streaming live transponder penerbangan komersial ADS-B
+    # Sumber Data: OpenSky Network REST API (wilayah udara FIR Jakarta WIIF & FIR Makassar WAAF)
+    # Output: Menghasilkan 60 leg jadwal aktif dengan disrupsi real-time dan evaluasi otomatis
+    st.caption("Menghubungkan langsung ke OpenSky Network REST API via transponder ADS-B.")
+    st.info("🛰️ **Wilayah Udara:** FIR Jakarta & Makassar (100–350 pesawat)")
+    btn_fetch = st.button("📡 Ambil Data Live OpenSky", use_container_width=True, type="primary")
+    fetch_slot = st.empty()
 
 with tab_sim:
     st.caption("Generate skenario gangguan dengan propagasi knock-on delay pada rotasi armada.")
@@ -301,16 +350,6 @@ with tab_sim:
 
     btn_simulate = st.button("🌪️ Generate Skenario Baru", use_container_width=True, type="primary")
     sim_slot = st.empty()
-
-with tab_live:
-    # Fitur: Tombol Ambil Data Live OpenSky
-    # Deskripsi: Mengambil streaming live transponder penerbangan komersial ADS-B
-    # Sumber Data: OpenSky Network REST API (wilayah udara FIR Jakarta WIIF & FIR Makassar WAAF)
-    # Output: Menghasilkan 60 leg jadwal aktif dengan disrupsi real-time dan evaluasi otomatis
-    st.caption("Menghubungkan langsung ke OpenSky Network REST API via transponder ADS-B.")
-    st.info("🛰️ **Wilayah Udara:** FIR Jakarta & Makassar (100–350 pesawat)")
-    btn_fetch = st.button("📡 Ambil Data Live OpenSky", use_container_width=True, type="primary")
-    fetch_slot = st.empty()
 
 st.sidebar.markdown("---")
 
