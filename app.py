@@ -104,42 +104,6 @@ h1, [data-testid="stTitle"] {
     100% { width: 100%; opacity: 0; }
 }
 
-/* Floating / Top-Right GitHub Quick Access Button */
-.github-corner-btn {
-    position: fixed;
-    top: 0.62rem;
-    right: 3.6rem;
-    z-index: 99999;
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    padding: 6px 14px;
-    background: linear-gradient(135deg, #1e293b, #0f172a);
-    color: #f8fafc !important;
-    border: 1px solid rgba(255, 255, 255, 0.16);
-    border-radius: 9999px;
-    font-size: 0.82rem;
-    font-weight: 600;
-    text-decoration: none !important;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
-    transition: all 0.22s ease-in-out;
-    backdrop-filter: blur(8px);
-}
-.github-corner-btn:hover {
-    background: linear-gradient(135deg, #334155, #1e293b);
-    border-color: #38bdf8;
-    color: #38bdf8 !important;
-    transform: translateY(-1px);
-    box-shadow: 0 6px 18px rgba(56, 189, 248, 0.28);
-}
-.github-corner-btn svg {
-    fill: currentColor;
-    transition: transform 0.2s ease;
-}
-.github-corner-btn:hover svg {
-    transform: scale(1.1);
-}
-
 /* Metric card styling for clarity & smooth hover */
 [data-testid="stMetric"] {
     background: rgba(30, 41, 59, 0.45);
@@ -163,17 +127,6 @@ h1, [data-testid="stTitle"] {
         padding-right: 0.85rem !important;
     }
     
-    /* Top GitHub button adaptation on phone */
-    .github-corner-btn {
-        top: 0.55rem;
-        right: 3.1rem;
-        padding: 5px 10px;
-        font-size: 0.74rem;
-    }
-    .github-corner-btn .github-star-text {
-        display: none;
-    }
-
     /* Wrap columns cleanly into responsive cards instead of squishing */
     [data-testid="stHorizontalBlock"] {
         flex-wrap: wrap !important;
@@ -259,15 +212,6 @@ h1, [data-testid="stTitle"] {
 
 <!-- Top Horizontal Loading Progress Bar -->
 <div id="top-progress-bar"></div>
-
-<!-- Top Right GitHub Access Link -->
-<a href="https://github.com/AnataSim/GAT-DRL-Aviation-Scheduling" target="_blank" rel="noopener noreferrer" class="github-corner-btn" title="View Source on GitHub">
-    <svg height="16" width="16" viewBox="0 0 16 16">
-        <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
-    </svg>
-    <span>GitHub</span>
-    <span class="github-star-text" style="color: #38bdf8; font-size: 0.75rem; background: rgba(56, 189, 248, 0.15); padding: 1px 6px; border-radius: 6px;">Repo</span>
-</a>
 """, unsafe_allow_html=True)
 
 # Tailwind CSS Ready for Custom Animations
@@ -276,8 +220,12 @@ st.markdown('<script src="https://cdn.tailwindcss.com"></script>', unsafe_allow_
 # Sidebar
 st.sidebar.markdown("""
 <div style="background: linear-gradient(135deg, #1e293b, #0f172a); padding: 14px 16px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.08); margin-bottom: 14px;">
-    <div style="font-weight: 700; color: #38bdf8; font-size: 1.1rem; display: flex; align-items: center; gap: 8px;">
-        ✈️ Control Center
+    <div style="font-weight: 700; color: #38bdf8; font-size: 1.1rem; display: flex; align-items: center; justify-content: space-between;">
+        <span>✈️ Control Center</span>
+        <a href="https://github.com/AnataSim/GAT-DRL-Aviation-Scheduling" target="_blank" rel="noopener noreferrer" style="color: #cbd5e1; font-size: 0.72rem; text-decoration: none; display: inline-flex; align-items: center; gap: 4px; background: rgba(255,255,255,0.08); padding: 3px 8px; border-radius: 6px; border: 1px solid rgba(255,255,255,0.12);" title="Open GitHub Repository">
+            <svg height="12" width="12" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+            GitHub
+        </a>
     </div>
     <div style="color: #94a3b8; font-size: 0.8rem; margin-top: 3px;">
         GAT-DRL Aviation Rescheduling
@@ -421,7 +369,7 @@ st.title("✈️ GAT-DRL Flight Rescheduling Dashboard")
 st.markdown("""
 **Real-time flight schedule recovery** using Graph Attention Networks + Proximal Policy Optimization.
 This dashboard shows the results of training and evaluating the GAT-PPO model against
-Genetic Algorithm (GA) and Unoptimized baselines.
+Genetic Algorithm (GA) and Unoptimized baselines. &nbsp; • &nbsp; [![GitHub Repo](https://img.shields.io/badge/GitHub-AnataSim%2FGAT--DRL--Aviation--Scheduling-181717?style=flat&logo=github)](https://github.com/AnataSim/GAT-DRL-Aviation-Scheduling)
 """)
 
 # Fitur: Data & Scenario Status (Section 1)
