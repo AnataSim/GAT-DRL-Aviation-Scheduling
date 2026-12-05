@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-11-29 13:11:19",
-  "original_total_delay_min": 941.0,
+  "timestamp": "2026-12-02 22:13:02",
+  "original_total_delay_min": 1739.0,
   "results": [
     {
       "method": "Unoptimized",
-      "total_delay": 893.0,
+      "total_delay": 1739.0,
       "clash_rate": 0.0,
       "constraint_satisfaction": 100.0,
-      "reward": -0.5945802337938363,
-      "inference_ms": 24.783899993053637,
+      "reward": -1.0497412305922944,
+      "inference_ms": 9.757099993294105,
       "violations": 0,
-      "delay_reduction_rate": 5.100956429330499,
+      "delay_reduction_rate": 0.0,
       "constraint_details": {
         "dual_assign": 0,
         "turnaround": 0,
@@ -20,13 +20,13 @@
     },
     {
       "method": "Genetic Algorithm",
-      "total_delay": 807.0,
+      "total_delay": 1601.0,
       "clash_rate": 0.0,
       "constraint_satisfaction": 100.0,
-      "reward": 3.6358767268862913,
-      "inference_ms": 12534.411800006637,
+      "reward": 2.3289246693502013,
+      "inference_ms": 7614.853799983393,
       "violations": 0,
-      "delay_reduction_rate": 14.240170031880977,
+      "delay_reduction_rate": 7.935595169637723,
       "constraint_details": {
         "dual_assign": 0,
         "turnaround": 0,
@@ -36,13 +36,13 @@
     },
     {
       "method": "GAT-PPO (Proposed)",
-      "total_delay": 830.0,
+      "total_delay": 1734.0,
       "clash_rate": 0.0,
       "constraint_satisfaction": 100.0,
-      "reward": 3.3992348565356005,
-      "inference_ms": 2742.3044000024674,
+      "reward": -3.300046003450259,
+      "inference_ms": 1899.2188000120223,
       "violations": 0,
-      "delay_reduction_rate": 11.79596174282678,
+      "delay_reduction_rate": 0.28752156411730884,
       "constraint_details": {
         "dual_assign": 0,
         "turnaround": 0,

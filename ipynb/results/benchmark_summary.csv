@@ -1,0 +1,4 @@
+Method,Total Delay (min),Saved (min),Reduction (%),Runtime (ms)
+Unoptimized,10278.0,0.0,0.0,0.0
+Genetic Algorithm (GA),9558.0,720.0,7.005253940455342,19266.289399995003
+GAT-PPO,9153.0,1125.0,10.945709281961472,1097.5065999955405
